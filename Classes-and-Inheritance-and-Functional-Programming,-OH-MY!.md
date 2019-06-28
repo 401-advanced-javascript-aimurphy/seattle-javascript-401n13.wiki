@@ -16,3 +16,5 @@ constructed object using a constructor function: var a = new Array(..)
 ## Functional Programming
 programming that is based on functions-lots of small, reusable functions. WRAP EVERYTHING IN FUNCTIONS!
 [more on this](https://www.freecodecamp.org/news/functional-programming-in-js-with-practical-examples-part-1-87c2b0dbc276/)
+
+Currying converts a function that takes multiple parameter into a function that takes a single parameter at a time. It wont run the function until all parameters are passed.
