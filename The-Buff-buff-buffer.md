@@ -15,3 +15,8 @@ So any character is going to be eight 0s and 1s long. For example:
 Back to buffer, 
 
 In node we can interact with buffer and make it bigger or smaller, make it a string and all sorts of things! Why? I'm not sure yet, I guess we will find that out tonight and add more here later.
+
+One little, two little, three little Endians~
+[Endians](https://www.youtube.com/watch?v=B50mNoVw21k)
+
+Not sure how this all goes together yet, either.
