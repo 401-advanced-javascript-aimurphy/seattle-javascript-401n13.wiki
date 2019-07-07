@@ -18,6 +18,7 @@
 * Horizontally scalable by increasing the number of machines
 
 sources:
+
 [the geek stuff: SQL vs NoSQL](https://www.thegeekstuff.com/2014/01/sql-vs-nosql-db/?utm_source=tuicool)
 
-[highly scalable blog: noSQL data modleing techniques](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
+[highly scalable blog: noSQL data modeling techniques](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
