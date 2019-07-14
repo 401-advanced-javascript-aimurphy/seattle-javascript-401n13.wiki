@@ -13,6 +13,8 @@ Make changes to the request and the response objects.
 End the request-response cycle.
 Call the next middleware function in the stack.
 
+In order to do these we kick middleware into action with `app.use`.
+
 sources:
 
 [John Cokos' lecture](https://frontrowviews.com/Home/Event/Play/5d0d65a15b0d4f43d83808a9)
