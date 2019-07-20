@@ -4,6 +4,7 @@ like singly linked lists, stacks are a data structure that can only see what com
 
 With LIFO in mind, don't get confused by the terms push and pop. With stacks, push and pop both work on the TOP of the stack. I guess that makes sense because that is the functional end; so think of it that way. **PUSH adds a a node to the TOP of the stack, and POP removes it. These operations are O(1)** because regardless how big and ugly stack mountain may be it doesn't take any extra time to drop something or take anything off the top of it.Another word we should know is to PEEK. This is how to look at just the TOP. If a stack is empty and your don't take a PEEK at it before you begin, you'll get a "null reference error". That makes sense.
 
+
 ### How to PUSH
 
 1. Create a new node, or have a node ready to add.
@@ -49,6 +50,12 @@ ALGORITHM Peek()
 
 	return Top
 ```
+
+
+* you can traverse the stack by using a while loop, `while(stack.pop())`
+
+* You can also use while (peek()) @ 10:25am
+
 
 # Don't Forget the QUEUES
 
