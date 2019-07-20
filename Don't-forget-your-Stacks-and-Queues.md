@@ -11,7 +11,8 @@ With LIFO in mind, don't get confused by the terms push and pop. With stacks, pu
 3. Don't forget to reassign the title of TOP from the old top to the new top.
 
 Here's a pseudo code for that because you need more exposure, you aren't great at it yet:
-```ALOGORITHM Push(node)
+```
+ALGORITHM Push(node)
 //INPUT <-- Node to add
 // OUTPUT <-- none
 
@@ -28,7 +29,8 @@ Here's a pseudo code for that because you need more exposure, you aren't great a
 
 Here's some pseudo code for pop because look! You are already getting better at this! WOOT!
 
-```ALGORITHM Pop()
+```
+ALGORITHM Pop()
 // INPUT <-- No input
 / OUTPUT <-- Top Node of stack
 
@@ -40,7 +42,8 @@ Here's some pseudo code for pop because look! You are already getting better at 
 
 ### How to Peek
 If you don't like being barked at, always peek before you pop. You can't pop if there's nothing to pop, right? IF you do this you'll get a `NullExceptionError`. BOO! So, here is what you should do:
-```ALGORITHM Peek()
+```
+ALGORITHM Peek()
 // INPUT <-- none
 // OUTPUT <-- Node of top of stack
 
@@ -67,7 +70,8 @@ Adding a caboose is an O(1) action because slapping one on the end of 1 or 1 mil
 3. Now that we're safely added, we can move the title of REAR to the newly enqueued node.
 
 Here is some sweet pseudo code for that move:
-```ALGORITHM Enqueue(node)
+```
+ALGORITHM Enqueue(node)
 // INPUT <-- Node to add to queue
 // OUTPUT <-- none
 
@@ -83,7 +87,8 @@ Here is some sweet pseudo code for that move:
 4. Return that node, temp, to the trash!
 
 Here is some pseudo code for the sick move:
-```ALGORITHM Dequeue()
+```
+ALGORITHM Dequeue()
 
 	Node temp <-- Front
 	Front <-- Front.Next
@@ -92,11 +97,14 @@ Here is some pseudo code for the sick move:
 	return temp;
 ```
 
-### How to Peek-at-queue ![pikachu from giphy](https://media.giphy.com/media/Bve8CDLZCFuZa/giphy.gif)
+### How to Peek-at-queue ![slackachu from revelry](https://emoji.slack-edge.com/T045BEDPN/pikachu_dancing/e30f770385c93fe5.gif)
 
 much like peeking at stacks:
-```ALGORITHM Peek()
+```
+ALGORITHM Peek()
 
 	return Front
 ```
 
+source:
+[codefellows](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-10/resources/stacks_and_queues.html)
