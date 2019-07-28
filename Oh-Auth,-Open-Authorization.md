@@ -11,3 +11,8 @@ Oauth does something similar. It creates this limited access key that still give
 * Consumer, that's the 3rd party website
 * Service provider, the site that you're resources are located
 
+sources:
+
+[]()
+[]()
+[]()
