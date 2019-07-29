@@ -1,8 +1,8 @@
-#OAUTH is your valet key
+# OAUTH is your valet key
 
-authorization without sharing authentication
+**authorization without sharing authentication:**
 
-Don't know you, but I will trust provider on what you are allowed to do
+> _I don't know you, but I will trust the provider on what you are allowed to do_
 
 If you have a really nice car with all the bells and whistles, you probably have a valet key--which I'd never heard of because I drive a base model jetta. Anyhow, the valet key allows somebody, like a valet, limited access to your vehicle. It's kind of like a form of interface segregation _([see wiki on SOLID principles](http://comingsoon))_ where you have the real key that gives you all the features, but your valet only need ot be able to park your car--not rummage through the trunk or checkout your gps or whatever fancy cars have. 
 
