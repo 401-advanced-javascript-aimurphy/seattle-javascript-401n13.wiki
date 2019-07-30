@@ -21,9 +21,12 @@ In its compact form, every jwt is made of 3 parts separated by dots:
   "typ": "JWT"
 }
 ```
-payload holds the claims. Claims are the info about the entity or user, and they come in 3 flavors:
+**payload** holds the claims. Claims are the info about the entity or user, and they come in 3 flavors:
 
-registered
-public
+registered - predefined but not mandatory (iss, exp, sub, aud): only 3 char long because jwt is compact!
+
+public - 
+
 private
-footer:
+
+**footer**
