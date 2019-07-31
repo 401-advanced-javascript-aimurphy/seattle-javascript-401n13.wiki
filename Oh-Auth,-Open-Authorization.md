@@ -13,14 +13,14 @@ Oauth does something similar. It creates this limited access key that still give
 
 sources:
 
-[oauth2](https://aaronparecki.com/oauth-2-simplified/)
+[oauth2 simplified](https://aaronparecki.com/oauth-2-simplified/)
 
-[simple rest api with oauth](https://developer.okta.com/blog/2018/08/21/build-secure-rest-api-with-node)
+[build a node(simple rest) API w/ oauth](https://developer.okta.com/blog/2018/08/21/build-secure-rest-api-with-node)
 
 [oauth2 with google APIs](https://developers.google.com/identity/protocols/OAuth2)
 
-[bcrypt](https://www.npmjs.com/package/bcrypt)
+[oauth server side w/ google](https://developers.google.com/identity/protocols/OAuth2WebServer)
 
-[OWASP authentication cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+[openID on google](https://developers.google.com/identity/protocols/OpenIDConnect)
 
 [seriously, wikipedia](https://en.wikipedia.org/wiki/OAuth)
