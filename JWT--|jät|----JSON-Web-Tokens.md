@@ -1,6 +1,8 @@
 JWT will format the information into a json object (), which can be either signed, encrypted or both.
 
-To sign a token you'll do this digitally either using a secret (via HMAC algorithm) or a key pair (using RSA or ECDSA). If a token is signed, but not encrypted, everyone can read the contents of the token. If it is encrypted it can provide secrecy between parties. 
+To sign a token you'll do this digitally either using a secret (via HMAC algorithm) or a key pair (using RSA or ECDSA). 
+
+If a token is signed, but not encrypted, everyone can read the contents of the token. If it is encrypted it can provide secrecy between parties. 
 
 ## Use Cases
 
@@ -26,11 +28,11 @@ contains the token type, jwt, and the signing algorithm, which can be HMAC SHA25
 ### Payload
 holds the claims. Claims are the info about the entity or user, and they come in 3 flavors:
 
-**registered** - predefined and recommended but not mandatory (ex: jti, iss, exp, sub, aud...[see them all](https://tools.ietf.org/html/rfc7519#section-4.1)). Notice they're only 3 char long. This is because jwt is compact!
+**REGISTERED** - predefined and recommended but not mandatory (ex: jti, iss, exp, sub, aud...[see them all](https://tools.ietf.org/html/rfc7519#section-4.1)). Notice they're only 3 char long. This is because jwt is compact!
 
-**public** - try to define these with IANA JWT registry or as a URI with a collision resistant namespace. You can name it freely but you might run into collisions if you're not careful.
+**PUBLIC** - try to define these with IANA JWT registry or as a URI with a collision resistant namespace. You can name it freely but you might run into collisions if you're not careful.
 
-**private** - none of the above, these are made up and shared between parties who've agreed on using them.
+**PRIVATE** - none of the above, these are made up and shared between parties who've agreed on using them.
 
 sample payload before it gets encoded into pt2 of the token:
 ```
@@ -57,9 +59,9 @@ The server's protected routes will check for a valid token in the Authorization 
 
 ***
 
-###### app(client)  _--req auth to auth server-->_  auth0(auth server)
-###### app(client)  _<--if auth granted, sends token--_  auth0(auth server)
-###### app(client)  _--uses token to access routes/resources-->_  your API(resource server)
+###### 👾app(client)  _--req auth to auth server-->_  🛡auth0(auth server)
+###### 👾app(client)  _<--if auth granted, sends 💰token--_  🛡auth0(auth server)
+###### 👾app(client)  _--uses token💰 to access routes/resources-->_  🗃your API(resource server)
 
 ***
 
