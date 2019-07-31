@@ -43,3 +43,9 @@ private
 * Keep using HTTP. Don't send tokens over non-HTTPS connections as those requests can be intercepted and tokens compromised. 🤨
 
 * Keep in mind your use cases. Adding a secondary token verification system that ensures tokens were generated from your server, for example, may not be common practice, but may be necessary to meet your requirements.
+
+sources:
+
+[auth0/node-jsonwebtoken on github](https://github.com/auth0/node-jsonwebtoken)
+
+[JWT.IO](https://jwt.io/introduction/)
