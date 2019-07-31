@@ -46,3 +46,7 @@ sources:
 [express router param](https://expressjs.com/en/4x/api.html#router.param)
 
 [mongoose middleware docs](https://mongoosejs.com/docs/middleware.html)
+
+[mongoose populate virtuals](https://mongoosejs.com/docs/populate.html#populate-virtuals)
+
+[mongoose subdocs](https://mongoosejs.com/docs/subdocs.html)
