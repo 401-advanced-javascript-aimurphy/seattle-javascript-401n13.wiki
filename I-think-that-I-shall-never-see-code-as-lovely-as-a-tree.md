@@ -41,7 +41,9 @@ Picture:
 ![cf tree](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-15/resources/images/depthTraversal.PNG)
 
 PRE: a-b-d-e-c-f
+
 IN: d-b-e-a-f-c
+
 POST: d-e-b-f-c-a
 
 ### 2. Breadth First
