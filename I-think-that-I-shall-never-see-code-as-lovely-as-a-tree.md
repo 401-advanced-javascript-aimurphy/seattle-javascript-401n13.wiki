@@ -1,15 +1,4 @@
-Tree Anatomy
-
-Root - the top node, the tree's beginning
-
-Left and Right child - the split from the root, left and right
-
-Edge - (I need to ask on this) a link between 2 nodes
-
-Leaf - a node w/out kids, the terminus of the tree--root to leaf
-
-
-
+## Tree Anatomy
 > I think that I shall never see	 
 > A poem lovely as a tree.	 
 > A tree whose hungry mouth is prest	 
@@ -24,3 +13,23 @@ Leaf - a node w/out kids, the terminus of the tree--root to leaf
 > But only God can make a tree. 
 >
 > _-Joyce Kilmer_
+
+* Root - the top node, the tree's beginning
+
+* Left and Right child - the split from the root, left and right
+
+* Edge - (I need to ask on this) a link between 2 nodes, the branch
+
+* Leaf - a node w/out kids, the terminus of the tree--root to leaf
+
+* Height - how many branches deep a tree is from the root to the highest leaf
+
+
+## How to climb a tree... like a programmer
+
+### A. Depth First
+
+
+
+### 2. Breadth First
+
