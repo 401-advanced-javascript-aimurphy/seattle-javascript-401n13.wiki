@@ -44,7 +44,8 @@ PRE: a-b-d-e-c-f
 i care about it as soon as i see it(11:20)
 
 IN: d-b-e-a-f-c
-go down the the bottom and look backwards
+go down the the bottom and look backwards... I care about the node BETWEEN @1143
+
 POST: d-e-b-f-c-a
 i care about the end, so start at the end and look back
 
