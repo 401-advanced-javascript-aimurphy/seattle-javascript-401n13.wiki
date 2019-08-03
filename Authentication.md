@@ -42,19 +42,16 @@ Both protocols are based on a public key cryptography challenge-response model.
 
 ### JWT
 
-`header.payload.signature`
-
-#### 2-part header: 
-type of the token (=JWT) and the signing algorithm being used, such as HMAC SHA256 or RSA
-
-#### Payload contains claims
-Claims are statements about an entity (typically, the user) and additional data. There are three types of claims:
-* registered:predefined
-* public:should be defined via URI or registry
-* private claims: custom, defined between parties
-#### Signature
+[Go to JWT wiki](https://github.com/401-advanced-javascript-aimurphy/seattle-javascript-401n13/wiki/JWT--%7Cj%C3%A4t%7C----JSON-Web-Tokens)
 
 ### Password Managers
 
 And then there are password managers which are kind of both?
 
+sources:
+
+[bcrypt](https://www.npmjs.com/package/bcrypt)
+
+[OWASP authentication cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+
+[basic auth on wikipedia](https://en.wikipedia.org/wiki/Basic_access_authentication)
