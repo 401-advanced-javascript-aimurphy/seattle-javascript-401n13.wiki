@@ -16,6 +16,33 @@ the evenetemitter class is accessed through the events module so you'll need to 
 const EventEmitter = require('events').EventEmitter;
 const myEventEmitter = new EventEmitter;
 ```
+how to put it into action
+
+decide what event you want to react to, and then write a function for it. Event emitter will act as the link from that event to your responding function.
+for example:
+say you have a chatroom and you want to notify folks whenever somebody enters the chat
+
+write the function for the notification--aka, the event handler:
+```
+function enteredChat(username){
+//assuming we have a function to alert all, we will put it in here as a callback
+alertAll(`${username} has entered the chat, y'all!`);
+}
+```
+Now hook-up the event listener (which uses the event emitters `.on` method, that's how we listen):
+```
+myEventEmitter.on('enteredChat',enteredChat);
+```
+nothing is happening yet because we're just listening. we aren't fully wired. We need the listener to meet the handler, and that's the `.emit` method. So for our chat, we may want to do this upon login. Soon as the person logs into chat, we'll announce them. So the emitter for that would be:
+```
+function login(username){
+myEventEmitter.emit('enteredChat', username);
+}
+```
+
+what if you want to forget? Stop the listening...
+you might want to do this for performance or to avoid memory leaks. Why use it if you no longer need it, right? Keep things simple and tidy.
+
 
 
  asynchronous event-driven architecture where emitter objects emit events that cause listener objects to be called. 
