@@ -1,3 +1,5 @@
+.on is your tuner and .emit the a radio wave
+
 Every time you click a button or press a key while interacting with a webpage, you've just executed an event. Events trigger functions that can cause the interface to change or react to the user.
 
 major players:
