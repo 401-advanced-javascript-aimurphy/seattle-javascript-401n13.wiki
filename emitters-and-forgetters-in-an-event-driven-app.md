@@ -1,14 +1,14 @@
-.on is your tuner and .emit the a radio wave
+> .on is your tuner and .emit the a radio wave -Aileen
 
 Every time you click a button or press a key while interacting with a webpage, you've just executed an event. Events trigger functions that can cause the interface to change or react to the user.
 
-major players:
+### major players:
 
 * event handlers: callback functions that are triggered when the event happens
 
-*main loop that listens for events and calls on the appropriate event handlers
+* main loop that listens for events and calls on the appropriate event handlers
 
-Tools
+### Tools
 
 node.js has a cool module that has done some of the event coding for you: eventemitter
 
@@ -18,9 +18,10 @@ the evenetemitter class is accessed through the events module so you'll need to 
 const EventEmitter = require('events').EventEmitter;
 const myEventEmitter = new EventEmitter;
 ```
-how to put it into action
 
-decide what event you want to react to, and then write a function for it. Event emitter will act as the link from that event to your responding function.
+### Put them to work!
+
+First, decide what event you want to react to and then write a function for it. Event emitter will act as the link from that event to your responding function.
 for example:
 say you have a chatroom and you want to notify folks whenever somebody enters the chat
 
@@ -42,12 +43,15 @@ myEventEmitter.emit('enteredChat', username);
 }
 ```
 
-what if you want to forget? Stop the listening...
+what if you want to forget? 
+### Stop the listening...
 you might want to do this for performance or to avoid memory leaks. Why use it if you no longer need it, right? Keep things simple and tidy.
 
 
 
- asynchronous event-driven architecture where emitter objects emit events that cause listener objects to be called. 
+
+#### morerandomnotes
+asynchronous event-driven architecture where emitter objects emit events that cause listener objects to be called. 
 
 Purpose to avoid issues of complexity and collision
 
