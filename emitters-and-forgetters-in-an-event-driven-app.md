@@ -2,7 +2,7 @@
 
 Every time you click a button or press a key while interacting with a webpage, you've just executed an event. Events trigger functions that can cause the interface to change or react to the user.
 
-### major players:
+### Major Players:
 
 * event handlers: callback functions that are triggered when the event happens
 
@@ -65,4 +65,9 @@ to go async, use setImmediate() or process.nextTick()
 sources
 
 [meduim: nodjs event emitter explained](https://medium.com/technoetics/node-js-event-emitter-explained-d4f7fd141a1a)
+
 [alligator.io: event-driven programming](https://alligator.io/nodejs/event-driven-programming/)
+
+[node event emitter on tutorials point](https://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
+
+[Node docs: events](https://nodejs.org/api/events.html)
