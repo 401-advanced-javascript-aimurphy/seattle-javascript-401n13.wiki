@@ -1,4 +1,6 @@
-> .on is your tuner and .emit the a radio wave -Aileen
+> _`.emit` is like a radio wave and `.on` is your tuner._
+> 
+> -- Aileen (yea, I self-quoted 😎)
 
 Every time you click a button or press a key while interacting with a webpage, you've just executed an event. Events trigger functions that can cause the interface to change or react to the user.
 
