@@ -34,4 +34,8 @@ CLIENT
 connect to the server and wait....
 once they hear the event and process it.
 
-[medium:day 51- osi]()
+sources:
+
+[medium:day 51- osi](https://medium.com/@int0x33/day-51-understanding-the-osi-model-f22d5f3df756)
+
+also refer to FRV day: 8/10 for timestamps
