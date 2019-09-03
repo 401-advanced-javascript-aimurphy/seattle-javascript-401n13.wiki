@@ -19,7 +19,7 @@ JSX enables us to have rendering logic, logic, and UI logic, markup, side by sid
 
 You don't have to use JSX to use React, but it can be a helpful visual aid when working with UI and also gives better error messages.
 
-You can embed variables into the markup by using {} like so:
+### You can embed variables into the markup by using {} like so:
 ```
 function formatName(user) {
   return user.firstName + ' ' + user.lastName;
@@ -45,7 +45,7 @@ ReactDOM.render(
 _here you can see a function called inside the {} space, modifying that user variable. The user variable alone or any other type of js could have been in there. Cool, huh?_
 
 
-JSX is an Expression Too
+### It's an expression, too! Use it with ifs, loops, return it from fns and more!
 After compilation, JSX expressions become regular JavaScript function calls and evaluate to JavaScript objects.
 Meaning that you can use JSX inside of if statements and for loops, assign it to variables, accept it as arguments, and return it from functions!
 ```
@@ -58,8 +58,39 @@ function getGreeting(user) {
 ```
 _if there's a user, the page will render a hello to the user, if not, Hello Stranger on the screen._
 
-You can specify attributes
+### You can specify attributes
+Just don't use quotes around your curly braces. Either use quotes (for string values) or curly braces (for expressions), but not both in the same attribute. Also this PSA:
+> Warning:
+> Since JSX is closer to JavaScript than to HTML, React DOM uses camelCase property naming convention instead of HTML attribute names.
+> For example, class becomes className in JSX, and tabindex becomes tabIndex.
 
+So here's a string
+
+`const element = <div tabIndex="0"></div>;`
+
+And now for a js expression. COOL!
+
+`const element = <img src={user.avatarUrl}></img>;`
+
+### Have some kids!
+...or don't, and just close off that empty tag with a `/>`. Otherwise:
+```
+const element = (
+  <div>
+    <h1>Hello!</h1>
+    <h2>Good to see you here.</h2>
+  </div>
+);
+```
+
+### Prevent Injection Attacks
+
+
+### Rep' your objects, too!
+
+
+## Render the ELEMENTS!
+Much like in the real world, the smallest building block of React apps is an element.
 
 _Tip:_
 _We recommend using the “Babel” language definition for your editor of choice so that both ES6 and JSX code is properly highlighted._
