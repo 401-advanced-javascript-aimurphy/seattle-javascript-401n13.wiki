@@ -15,11 +15,11 @@ test them all--but you'll need a browser-like environment AND this type of rende
 
 more on all of that [**here~**](https://airbnb.io/enzyme/docs/api/mount.html)
 
-## Snapshot Test W/ Jest
+## Snapshot Test w/ [Jest](https://jestjs.io/docs/en/snapshot-testing)
 Prevent unexpected UI changes by using this test! Like taking a picture, then laying another picture over it and looking for the discrepancies:
 > The test will fail if the two snapshots do not match: either the change is unexpected, or the reference snapshot needs to be updated to the new version of the UI component.
 
-### Snapshot ground rules [from Jest](https://jestjs.io/docs/en/snapshot-testing):
+### Snapshot ground rules from Jest:
 ### 1. Treat snapshots as code
 
 Commit snapshots and review them as part of your regular code review process. This means treating snapshots as you would any other type of test or code in your project.
@@ -46,3 +46,16 @@ Always strive to use descriptive test and/or snapshot names for snapshots. The b
 There's always more--the link in the header takes you to more ☝️❤️
 
 ## Continuous Deployment with AWS (S3 and Elastic BeanStalk)
+[one](https://medium.com/@jeffreyrussom/react-continuous-deployments-with-aws-codepipeline-f5034129ff0e)
+
+[two](https://medium.com/@kyle.galbraith/how-to-continuously-deploy-a-static-website-in-style-using-github-and-aws-3df7ecb58d9c)
+
+
+## Bookmarks:
+* [selenium](https://www.seleniumhq.org/)
+* [webdriver](https://webdriver.io/)
+* [nightmare](http://www.nightmarejs.org/)
+
+#### A couple more:
+* [enzyme api reference](https://airbnb.io/enzyme/docs/api/)
+* [styleguidist](https://react-styleguidist.js.org/docs/getting-started.html)
