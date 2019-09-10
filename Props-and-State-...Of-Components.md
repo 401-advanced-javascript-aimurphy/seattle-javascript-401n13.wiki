@@ -69,8 +69,10 @@ React events are named using camelCase, rather than lowercase.
 With JSX you pass a function as the event handler, rather than a string.
 For example, the HTML:
 ```
-<button onclick="activateLasers()"> <-- <button onClick={activateLasers}>
-//the rest is the same
+<button onclick="activateLasers()"> --becomes--> <button onClick={activateLasers}>
+
+  //the rest is the same
+
   Activate Lasers
 </button>
 ```
