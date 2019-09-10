@@ -29,6 +29,8 @@ class Welcome extends React.Component {
   }
 }
 ```
+more about [fn vs class](https://medium.com/@Zwenza/functional-vs-class-components-in-react-231e3fbd7108) styles
+
 you can get more examples of composing, as well as extracting, components [here 🖥🖱](https://reactjs.org/docs/components-and-props.html)click!
 
 ## State and the Cyyyyyycle of Life!🎶🦁🐾
@@ -60,6 +62,7 @@ this.setState(function(state, props) {
 ```
 
 more classy infos on states [here](https://reactjs.org/docs/state-and-lifecycle.html)😎
+will also expand on the beauty of [setState](https://css-tricks.com/understanding-react-setstate/)
 
 ## ROEs of Event Handling
 React events are named using camelCase, rather than lowercase.
@@ -77,9 +80,11 @@ Another difference is that you cannot return false. Instead we `preventDefault()
 more event wrangling [here](https://reactjs.org/docs/handling-events.html) yeehaw! 🐄🤠
 
 ## forms
+controlled components
+
 [here](https://reactjs.org/docs/forms.html)
 ***
 
 sources:
 
-[more from React Docs, ch.4-9](https://reactjs.org/docs/components-and-props.html)
+[more from React Docs, ch.4-9](https://reactjs.org/docs/conditional-rendering.html)
