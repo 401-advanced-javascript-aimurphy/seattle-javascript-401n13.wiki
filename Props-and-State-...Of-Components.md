@@ -82,7 +82,11 @@ Another difference is that you cannot return false. Instead we `preventDefault()
 more event wrangling [here](https://reactjs.org/docs/handling-events.html) yeehaw! 🐄🤠
 
 ## forms
-controlled components
+forms are a bit of a special case in React since they naturally keep some internal state. Elements like `<input>`, `<textarea>`, and `<select>` typically maintain their own state and update it based on user input. In React, mutable state is typically kept in the state property of components, and only updated with setState(). But say you want to be able to handle submissions a certain way and have access to the data the user enters in to the form. 
+
+> We can combine the two by making the React state be the “single source of truth”. Then the React component that renders a form also controls what happens in that form on subsequent user input. An input form element whose value is controlled by React in this way is called a “controlled component”.
+
+### controlled components
 
 [here](https://reactjs.org/docs/forms.html)
 ***
