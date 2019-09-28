@@ -33,7 +33,11 @@ sources:
 
 [udacity on youtube](https://www.youtube.com/watch?v=C4NP8Eon3cA)
 
-[new RBAC link](https://digitalguardian.com/blog/what-role-based-access-control-rbac-examples-benefits-and-more)ne stuff 👇 will fix later
+[new RBAC link](https://digitalguardian.com/blog/what-role-based-access-control-rbac-examples-benefits-and-more)
+
+new stuff 👇 will fix later
+
+
 BEST PRACTICES FOR IMPLEMENTING RBAC
 Implementing a RBAC into your organization shouldn’t happen without a great deal of consideration. There are a series of broad steps to bring the team onboard without causing unnecessary confusion and possible workplace irritations. Here are a few things to map out first.
 
