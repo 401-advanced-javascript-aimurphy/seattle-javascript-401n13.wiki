@@ -21,3 +21,12 @@ redux is important for multiple things that need different kids of state.--growi
 
 Redux is on NPM:
 `npm install --save redux`
+
+links:
+[fcc redux](https://www.freecodecamp.org/news/understanding-redux-the-worlds-easiest-guide-to-beginning-redux-c695f45546f6/)
+
+[testing in jest](https://medium.com/netscape/testing-a-react-redux-app-using-jest-and-enzyme-b349324803a9)
+
+[more jest testing](https://medium.com/@netxm/testing-redux-reducers-with-jest-6653abbfe3e1)
+
+[intro to redux](https://redux.js.org/introduction/getting-started)
