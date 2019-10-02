@@ -1,7 +1,10 @@
-lots of boiler plate + magic = redux = context + reducer
-REDUX SOLVES!...the same problem context did: GLOBAL STATE
+#### lots of boiler plate + magic = redux = context + reducer
 
-(redux notes with John @ 839pm)
+![](https://media.giphy.com/media/ltar4lk7eBkCA/giphy.gif)
+
+## REDUX SOLVES!...the same problem context did: GLOBAL STATE
+
+(see FRV w/John @ 839pm 1 OCT 19)
 redux is context under the hood, it is also reducer (the switch case thing)
 
 Pros on context:
