@@ -2,7 +2,7 @@
 ### First install expo
 `npm install -g expo-cli`
 
-Then run the following commands to create a new React Native project called <ProjectName>:
+Then run the following commands to create a new React Native project called <ProjectName>, and pick the `blank` configuration:
 ```
 expo init <ProjectName>
 cd <ProjectName>
@@ -52,3 +52,4 @@ You'll also need tools like xcode. More info on that [here](https://facebook.git
 creating an app is simple as:
 
 `react-native init <ProjectName>`
+
